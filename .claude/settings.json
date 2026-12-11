@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e ' *)",
+      "Bash(git -c core.autocrlf=false diff --stat)",
+      "Bash(node --check admin/script.js)",
+      "PowerShell($s = \"C:\\\\Users\\\\REDEIN~1\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-REDE-INOVA-DROGARIAS-Documents-GitHub-portal-acesso-marketing\\\\be9ab20a-5874-401b-9cd6-bb3db22f5fba\\\\scratchpad\"; Copy-Item \"$s\\\\CSAT_MARKETING.gs\" \"$env:USERPROFILE\\\\Desktop\\\\1_CSAT_MARKETING.txt\" -Force; Copy-Item \"$s\\\\CONSULTA_CNPJ.gs\" \"$env:USERPROFILE\\\\Desktop\\\\2_CONSULTA_CNPJ.txt\" -Force; Get-Content \"$s\\\\CSAT_MARKETING.gs\" -Raw -Encoding UTF8 | Set-Clipboard; \"clipboard CSAT: \" + \\(\\(Get-Clipboard -Raw\\) -match \"action === 'status'\"\\); Remove-Item \"$env:USERPROFILE\\\\Desktop\\\\CSAT_MARKETING.txt\",\"$env:USERPROFILE\\\\Desktop\\\\CONSULTA_CNPJ_com_cache.txt\" -ErrorAction SilentlyContinue; for \\($i=0; $i -lt 15; $i++\\) { $h = \\(Invoke-WebRequest -UseBasicParsing \"https://redeinova-marketing.github.io/?t=$i\"\\).Content; if \\($h -match \"buscarRapido\"\\) { \"site no ar\"; break }; Start-Sleep 10 })",
+      "PowerShell($s = \"C:\\\\Users\\\\REDEIN~1\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-REDE-INOVA-DROGARIAS-Documents-GitHub-portal-acesso-marketing\\\\be9ab20a-5874-401b-9cd6-bb3db22f5fba\\\\scratchpad\"; Get-Content \"$s\\\\CSAT_MARKETING.gs\" -Raw -Encoding UTF8 | Set-Clipboard; \\(Get-Clipboard -Raw\\) -match \"action === 'status'\")",
+      "Bash(curl -sL -m 60 -w '  [%{time_total}s]\\\\n' 'https://script.google.com/macros/s/AKfycbwSOKZB1K5EX5HUvSCnT6YVnlPQO9jrv2er_cbuMGXKsMGHh0dpQJ2v0DoEndycpiCB/exec?action=status&cnpj=41687005000111')",
+      "Bash(curl -sL -m 60 -X POST -H 'Content-Type: text/plain;charset=utf-8' -d '{\"cnpj\":\"50412291000101\"}' 'https://script.google.com/macros/s/AKfycbzuMYMBuf2PdQ8oHKnTtAOQfkLQONCgBMt-FAZRCU2C37Vugou8HmQ9URXLe4gMyxG0/exec')",
+      "Bash(curl -s -m 30 'https://brasilapi.com.br/api/cnpj/v1/50412291000101')",
+      "Bash(curl -sL -m 60 -H 'Content-Type: text/plain;charset=utf-8' -d '{\"cnpj\":\"50412291000101\"}' 'https://script.google.com/macros/s/AKfycbzuMYMBuf2PdQ8oHKnTtAOQfkLQONCgBMt-FAZRCU2C37Vugou8HmQ9URXLe4gMyxG0/exec')",
+      "Bash(curl -sL -m 60 -H 'Content-Type: text/plain;charset=utf-8' -d '{\"cnpj\":\"41687005000111\"}' 'https://script.google.com/macros/s/AKfycbzuMYMBuf2PdQ8oHKnTtAOQfkLQONCgBMt-FAZRCU2C37Vugou8HmQ9URXLe4gMyxG0/exec')",
+      "Bash(curl -sL -m 60 https://script.google.com/macros/s/AKfycbzuMYMBuf2PdQ8oHKnTtAOQfkLQONCgBMt-FAZRCU2C37Vugou8HmQ9URXLe4gMyxG0/exec?cnpj=50412291000101)",
+      "Bash(git -C \"C:/Users/REDE INOVA DROGARIAS/Documents/GitHub/portal-acesso-marketing\" log --oneline -S 'AKfycbzuMYMB' -- index.html)",
+      "Bash(curl -s -m 30 'https://minhareceita.org/50412291000101')",
+      "Bash(curl -sL -m 60 'https://script.google.com/macros/s/AKfycbwtrigWkQWCQAW15lAyeGujN0c4Z8Zcdp_53MEGDM0UjIlXHZglmfsNdtMIqyokqyo7/exec?action=buscarLojaAdmin&busca=1508')",
+      "Bash(ls \"C:/Users/REDE INOVA DROGARIAS/Documents/GitHub/\")",
+      "Read(//c/Users/REDE INOVA DROGARIAS/Documents/GitHub/**)",
+      "mcp__claude_ai_Google_Sheets__get_values",
+      "mcp__claude_ai_Google_Drive__search_files",
+      "mcp__claude_ai_Google_Sheets__update_values",
+      "Bash(curl -sL -m 60 'https://script.google.com/macros/s/AKfycbwtrigWkQWCQAW15lAyeGujN0c4Z8Zcdp_53MEGDM0UjIlXHZglmfsNdtMIqyokqyo7/exec?cnpj=50412291000101')",
+      "Bash(curl -sL -m 60 'https://script.google.com/macros/s/AKfycbwEdJqwSt1ZjtuM0heFN7BNkDuyxKYsj5_k6R0edwhA4H18SSVoTHcLbKDWE7O_ZO9d/exec?action=buscarLojaAdmin&busca=1508')",
+      "Bash(curl -sL -m 60 'https://script.google.com/macros/s/AKfycbwEdJqwSt1ZjtuM0heFN7BNkDuyxKYsj5_k6R0edwhA4H18SSVoTHcLbKDWE7O_ZO9d/exec?action=cadastrarLojaAdmin')",
+      "Bash(curl -sL -m 60 'https://script.google.com/macros/s/AKfycbwtrigWkQWCQAW15lAyeGujN0c4Z8Zcdp_53MEGDM0UjIlXHZglmfsNdtMIqyokqyo7/exec?action=cadastrarLojaAdmin&email=teste@x.com&senha=errada&codigo=99999&cnpj=11111111111111&status=Teste')",
+      "Bash(time curl -sL -m 60 'https://script.google.com/macros/s/AKfycbwtrigWkQWCQAW15lAyeGujN0c4Z8Zcdp_53MEGDM0UjIlXHZglmfsNdtMIqyokqyo7/exec?action=buscarLojaAdmin&busca=99999')",
+      "Bash(curl -sL -m 60 https://script.google.com/macros/s/AKfycbwtrigWkQWCQAW15lAyeGujN0c4Z8Zcdp_53MEGDM0UjIlXHZglmfsNdtMIqyokqyo7/exec?cnpj=11111111111111)",
+      "Bash(curl -sL -m 60 \"https://script.google.com/macros/s/AKfycbwEdJqwSt1ZjtuM0heFN7BNkDuyxKYsj5_k6R0edwhA4H18SSVoTHcLbKDWE7O_ZO9d/exec?cnpj=11111111000111\")",
+      "mcp__claude_ai_Google_Sheets__batch_clear_values",
+      "Bash(curl -sL -m 60 \"https://script.google.com/macros/s/AKfycbwEdJqwSt1ZjtuM0heFN7BNkDuyxKYsj5_k6R0edwhA4H18SSVoTHcLbKDWE7O_ZO9d/exec?cnpj=50412291000101\")",
+      "mcp__claude_ai_Google_Drive__get_file_permissions"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\REDE INOVA DROGARIAS\\Documents\\GitHub\\redeinova-marketing.github.io",
+      "C:\\Users\\REDE INOVA DROGARIAS\\Documents\\GitHub\\redeinova-marketing.github.io\\admin"
+    ]
+  }
+}
